@@ -2,7 +2,7 @@ This style guide covers the conventions used at AC for things like code style, p
 
 ## Table of contents
 
-- [Codeing conventions](https://github.com/AlphacrucisCollege/AC-style-guide/wiki/Coding-conventions)
+- [Coding conventions](https://github.com/AlphacrucisCollege/AC-style-guide/wiki/Coding-conventions)
 - [App/Project conventions](https://github.com/AlphacrucisCollege/AC-style-guide/wiki/App-conventions)
 - Server layout
 - Common and recommended tools
